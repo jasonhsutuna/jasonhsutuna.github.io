@@ -4,7 +4,7 @@
 <title>許嘉偉作品集</title>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="許嘉偉 Jason 作品集：20 年科技媒體經驗，電信資費報導、手機評測、年度風雲機票選、拍照盲測、導購專題與海外採訪。">
+<meta name="description" content="許嘉偉 Jason 作品集：20 年科技媒體經驗，電信資費報導、手機評測、年度風雲機票選、拍照盲測、導購專題、AI 協作專案與海外採訪。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500;600&display=swap">
@@ -62,6 +62,7 @@ h1 small{font-size:.5em;font-weight:500;color:var(--muted);margin-left:.4em;lett
 .fig .tag{font-size:12px;letter-spacing:.1em;color:var(--accent);font-weight:700}
 .fig b{font-family:var(--font-num);font-size:34px;font-weight:600;line-height:1.15;color:var(--ink)}
 .fig b em{font-style:normal;font-family:var(--font-body);font-size:15px;font-weight:700;margin-left:2px}
+.fig b.txt{font-family:var(--font-body);font-size:26px;font-weight:700;line-height:1.35;word-break:keep-all}
 .fig span{font-size:13px;color:var(--muted);line-height:1.5}
 .case{display:flex;flex-direction:column;gap:12px;min-width:0}
 .case h3{font-size:20px;font-weight:700}
@@ -116,8 +117,8 @@ footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);paddin
   <header>
     <div class="eyebrow">作品集　2006 – 2026</div>
     <h1>許嘉偉<small>Jason</small></h1>
-    <p class="role">資深內容企劃｜網站內容營運｜科技產品溝通</p>
-    <p class="intro">在 ePrice 比價王工作 20 年，從技術編輯做到總編輯。這裡挑出幾件代表作：搶先的電信資費報導、高點閱評測、連續多年的網友票選活動，以及給一般消費者看的導購專題。數字都來自網站後台的點閱紀錄與活動統計。</p>
+    <p class="role">資深內容企劃｜網站內容營運｜AI 協作應用</p>
+    <p class="intro">在 ePrice 比價王工作 20 年，從技術編輯做到總編輯。這裡挑出幾件代表作：搶先的電信資費報導、高點閱評測、連續多年的網友票選活動，以及給一般消費者看的導購專題。另外也收錄五個<a href="#ai">用 AI 協作完成的專案</a>。報導與活動的數字來自網站後台的點閱紀錄與活動統計。</p>
     <div class="stats">
       <div class="stat"><b>6,900+</b><span>篇科技內容（2008–2026）</span></div>
       <div class="stat"><b>4.4 億</b><span>次總點閱</span></div>
@@ -298,6 +299,100 @@ footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);paddin
         <ul class="links">
           <li><a href="https://www.eprice.com.tw/product/brands/" target="_blank" rel="noopener">ePrice 手機品牌與規格總覽</a></li>
         </ul>
+      </div>
+    </article>
+
+  </div>
+
+  <section class="sec" id="ai">
+    <h2>AI 協作專案</h2>
+    <p>用 AI 工具解決工作與生活中的實際問題。以下五個專案由我提出需求、決定做法、實際測試與驗收，程式碼主要由 Claude 與 Codex 產生。除了第一項的編輯工具，其餘皆為 2026 年 12 月完成主要功能的個人專案。</p>
+  </section>
+
+  <div class="works">
+
+    <article class="work">
+      <div class="fig">
+        <span class="tag">流程工具</span>
+        <b class="txt">編輯流程<wbr>最佳化</b>
+        <span>圖片裁切、用語轉換、文章整理</span>
+      </div>
+      <div class="case">
+        <h3>編輯工作輔助工具</h3>
+        <p class="meta">2025 – 2026｜Chrome 擴充功能、macOS 捷徑</p>
+        <dl>
+          <dt>角色</dt><dd>依日常編輯流程訂出規格，逐項試用，並回報錯誤與調整方向</dd>
+          <dt>問題</dt><dd>編輯工作常要重複裁圖、整理文章連結，以及將外文或港式用語改成台灣讀者習慣的說法。</dd>
+          <dt>成果</dt><dd>完成<span class="hl">三種固定尺寸</span>的圖片裁切、港台用語轉換，以及從文章網址產生「本週回顧」HTML 的工具。另有網頁翻譯工具，可將譯文放在原文下方，並支援台灣用語校正。</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="fig">
+        <span class="tag">知識管理</span>
+        <b>7,400<em>筆</em></b>
+        <span>可搜尋的 AI 對話紀錄（約）</span>
+      </div>
+      <div class="case">
+        <h3>AI 共用知識庫與對話搜尋</h3>
+        <p class="meta">2026｜知識管理、文件規範、本機搜尋</p>
+        <dl>
+          <dt>角色</dt><dd>決定文件分類、更新規則與交接方式，並以實際問題測試能否找回舊資料</dd>
+          <dt>問題</dt><dd>使用多個 AI 工具時，過去的決定與解法散落各處，換工具就得重新說明。</dd>
+          <dt>成果</dt><dd>將家用伺服器的維護經驗整理成<span class="hl">約 20 份主題文件</span>，依症狀就能查到處理方式。另建立對話搜尋工具，收錄 ChatGPT、Claude、Codex 共<span class="hl">約 7,400 筆</span>紀錄，結果可回查日期與原文。</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="fig">
+        <span class="tag">資料整併</span>
+        <b>3.1<em>萬+</em></b>
+        <span>匯入相片庫的新檔案</span>
+      </div>
+      <div class="case">
+        <h3>個人相片庫整併</h3>
+        <p class="meta">2026｜資料搬遷、去重、品質檢查</p>
+        <dl>
+          <dt>角色</dt><dd>決定匯入範圍與重複照片的保留規則，並逐批核可刪除</dd>
+          <dt>問題</dt><dd>多年相片分散在 OneDrive、Google 相簿與 Flickr，有重複檔案，也有拍攝日期遺失的情況。</dd>
+          <dt>成果</dt><dd>將逾 <span class="hl">3.1 萬個</span>新檔案匯入自架相片庫，依原平台資料補回日期。先比對再處理重複照片，單批移除 1,519 張同秒重複檔，刪除項目先進垃圾桶，保留復原機會。</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="fig">
+        <span class="tag">資料比對</span>
+        <b>1,800<em>首+</em></b>
+        <span>完成跨平台配對的歌曲</span>
+      </div>
+      <div class="case">
+        <h3>跨平台歌單同步</h3>
+        <p class="meta">2026｜資料比對、人工審核流程</p>
+        <dl>
+          <dt>角色</dt><dd>規劃「先掃描、再試聽確認、最後加入」的流程，並回報配錯的案例，據此修正比對規則</dd>
+          <dt>問題</dt><dd>在 Spotify 新增歌曲後，YouTube Music 的同名歌單不會更新，自動搜尋又容易配到翻唱或現場版本。</dd>
+          <dt>成果</dt><dd>完成逾 <span class="hl">1,800 首</span>歌曲的配對。工具會列出候選版本供人確認，未經確認不會更動 YouTube 歌單，配錯也能移除。</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="fig">
+        <span class="tag">資訊呈現</span>
+        <b>3<em>個看板</em></b>
+        <span>書房、客廳、玄關</span>
+      </div>
+      <div class="case">
+        <h3>居家資訊看板</h3>
+        <p class="meta">2026｜需求規劃、資訊呈現、跨裝置整合</p>
+        <dl>
+          <dt>角色</dt><dd>依書房、客廳、玄關的使用情境決定各裝置要顯示的內容，並在實際使用中回報問題、取捨功能</dd>
+          <dt>問題</dt><dd>天氣、行事曆與家電狀態分散在不同 App，家中也有閒置的手機可以利用。</dd>
+          <dt>成果</dt><dd>將兩支舊手機與一台平板做成<span class="hl">三個資訊看板</span>，整合氣象署等公開資料與家電狀態。之後把玄關與客廳的資料傳遞移到家用伺服器，電腦關機時仍能更新。</dd>
+        </dl>
       </div>
     </article>
 
